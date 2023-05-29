@@ -1,5 +1,0 @@
-El Programa de Seguridad para Linux alienta a la comunidad de usuarios y expertos en seguridad a contribuir y participar activamente en el desarrollo y mejora de la seguridad en los sistemas Linux. Se anima a los usuarios a informar sobre posibles vulnerabilidades, compartir conocimientos y colaborar en la implementación de medidas de seguridad más sólidas.
-
-El programa mantiene una presencia activa en los foros y grupos de discusión de seguridad de Linux, así como en otras plataformas de colaboración. Se valora la retroalimentación y se utilizan los comentarios recibidos para mejorar continuamente el software y las prácticas de seguridad.
-
-En resumen, el Programa de Seguridad para Linux se compromete a proporcionar un entorno seguro para los usuarios de Linux mediante la implementación de medidas de seguridad sólidas, la colaboración con la comunidad y la promoción de las mejores prácticas de seguridad en todo el ecosistema Linux.
